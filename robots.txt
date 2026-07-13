@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /user-profiles/
+Disallow: /cart/
+Disallow: /checkout/
+
+Sitemap: https://naraka-bladepoint-cheats.com/sitemap.xml
